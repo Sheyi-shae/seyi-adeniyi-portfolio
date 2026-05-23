@@ -1,0 +1,216 @@
+export const personalInfo = {
+  name: "Seyi Emmanuel Adeniyi",
+  shortName: "Seyi Adeniyi",
+  title: "Full Stack Developer",
+  tagline: "I build products that solve real problems and scale gracefully.",
+  bio: "Full Stack Developer based in Nigeria with 4+ years crafting high-performance web applications. I bridge elegant frontend experiences with robust backend architecture — turning complex requirements into clean, maintainable code.",
+  email: "seyiadeniyi@gmail.com",
+  phone: "+234 812 345 6789",
+  location: "Lagos, Nigeria",
+  available: true,
+  yearsExp: 4,
+  projectsDone: 30,
+  happyClients: 18,
+  socials: {
+    github: "https://github.com/seyiadeniyi",
+    linkedin: "https://linkedin.com/in/seyiadeniyi",
+    twitter: "https://twitter.com/seyiadeniyi",
+  },
+};
+
+export const skills = [
+  { name: "Next.js", level: 95, category: "Frontend" },
+  { name: "React.js", level: 93, category: "Frontend" },
+  { name: "TypeScript", level: 88, category: "Frontend" },
+  { name: "Tailwind CSS", level: 96, category: "Frontend" },
+  { name: "Node.js", level: 90, category: "Backend" },
+  { name: "Express.js", level: 88, category: "Backend" },
+  { name: "PostgreSQL", level: 84, category: "Backend" },
+  { name: "MySQL", level: 82, category: "Backend" },
+  { name: "MongoDB", level: 85, category: "Backend" },
+  { name: "Prisma ORM", level: 87, category: "Backend" },
+  { name: "REST APIs", level: 92, category: "Backend" },
+  { name: "GraphQL", level: 76, category: "Backend" },
+];
+
+export const services = [
+  {
+    id: "01",
+    title: "Full Stack Web Apps",
+    description: "End-to-end development of scalable web applications with modern frameworks, clean architecture, and production-ready deployments.",
+    icon: "Layout",
+    highlight: true,
+  },
+  {
+    id: "02",
+    title: "API Development",
+    description: "Robust RESTful and GraphQL APIs built with Node.js/Express, featuring authentication, rate limiting, and comprehensive documentation.",
+    icon: "Zap",
+  },
+  {
+    id: "03",
+    title: "Database Design",
+    description: "Thoughtful schema design and optimization across PostgreSQL, MySQL, and MongoDB with Prisma ORM for type-safe queries.",
+    icon: "Database",
+  },
+  {
+    id: "04",
+    title: "UI/UX Implementation",
+    description: "Pixel-perfect, accessible interfaces from Figma designs to production — responsive, fast, and delightful to use.",
+    icon: "Paintbrush",
+  },
+  {
+    id: "05",
+    title: "Performance Optimization",
+    description: "Auditing and refactoring codebases for speed — Core Web Vitals, server-side rendering, lazy loading, and query optimization.",
+    icon: "Gauge",
+  },
+  {
+    id: "06",
+    title: "Technical Consulting",
+    description: "Advising startups and teams on architecture decisions, tech stack choices, and engineering best practices.",
+    icon: "MessageSquare",
+  },
+];
+
+export const clientProjects = [
+  {
+    id: "cp1",
+    title: "TradeHive — B2B Marketplace",
+    client: "TradeHive Ltd.",
+    type: "Client Project",
+    year: "2024",
+    description: "A multi-vendor B2B marketplace platform with real-time inventory, order management, invoicing, and vendor dashboards. Handles 10,000+ SKUs and integrates Paystack & Flutterwave payment gateways.",
+    stack: ["Next.js", "Node.js", "PostgreSQL", "Prisma", "Tailwind"],
+    image: "/projects/tradehive.jpg",
+    liveUrl: "#",
+    color: "#1a3a2a",
+    featured: true,
+    metrics: ["10k+ Products", "3x Vendor Growth", "99.9% Uptime"],
+  },
+  {
+    id: "cp2",
+    title: "MedTrack — Hospital EHR",
+    client: "MedTrack Solutions",
+    type: "Client Project",
+    year: "2024",
+    description: "Electronic Health Records system for a chain of clinics in Lagos. Features patient management, appointment scheduling, lab result tracking, and role-based staff access.",
+    stack: ["Next.js", "Express.js", "MySQL", "Prisma", "Tailwind"],
+    image: "/projects/medtrack.jpg",
+    liveUrl: "#",
+    color: "#1a2a3a",
+    featured: true,
+    metrics: ["5 Clinics", "2k+ Patients", "HIPAA Compliant"],
+  },
+  {
+    id: "cp3",
+    title: "Fundly — Fintech Dashboard",
+    client: "Fundly Finance",
+    type: "Client Project",
+    year: "2023",
+    description: "Investment and savings dashboard for a Nigerian fintech startup. Real-time portfolio tracking, transaction history, KYC flow, and automated savings plans with interest calculations.",
+    stack: ["React.js", "Node.js", "MongoDB", "Express.js"],
+    image: "/projects/fundly.jpg",
+    liveUrl: "#",
+    color: "#2a1a3a",
+    metrics: ["₦500M+ Tracked", "4.8★ Rating", "12k Users"],
+  },
+  {
+    id: "cp4",
+    title: "LectureLift — EdTech LMS",
+    client: "LectureLift Inc.",
+    type: "Client Project",
+    year: "2023",
+    description: "Learning Management System with video streaming, progress tracking, quiz engine, certificate generation, and instructor analytics dashboard.",
+    stack: ["Next.js", "Node.js", "PostgreSQL", "Tailwind"],
+    image: "/projects/lecturelift.jpg",
+    liveUrl: "#",
+    color: "#3a2a1a",
+    metrics: ["200+ Courses", "8k Students", "95% Completion"],
+  },
+];
+
+export const personalProjects = [
+  {
+    id: "pp1",
+    title: "DevBridge — Developer Collaboration Platform",
+    type: "Personal Project",
+    year: "2024",
+    description: "Open-source platform for developers to find collaborators, share ideas, and build side projects together. Features matching algorithm, real-time chat, and project rooms.",
+    stack: ["Next.js", "Node.js", "MongoDB", "Socket.io", "Tailwind"],
+    githubUrl: "https://github.com/seyiadeniyi/devbridge",
+    liveUrl: "#",
+    stars: 340,
+    color: "#1e3a4a",
+  },
+  {
+    id: "pp2",
+    title: "QueryForge — Visual SQL Builder",
+    type: "Personal Project",
+    year: "2024",
+    description: "Browser-based visual query builder for PostgreSQL and MySQL. Drag-and-drop table joins, condition builder, and instant query preview. No SQL knowledge required.",
+    stack: ["React.js", "TypeScript", "Node.js", "Express.js"],
+    githubUrl: "https://github.com/seyiadeniyi/queryforge",
+    liveUrl: "#",
+    stars: 218,
+    color: "#2a3a1a",
+  },
+  {
+    id: "pp3",
+    title: "Stackr — Dev Tool Aggregator",
+    type: "Personal Project",
+    year: "2023",
+    description: "Curated directory of developer tools, libraries, and resources with filtering, bookmarking, and weekly newsletter. Built as a weekend project that grew to 2k monthly users.",
+    stack: ["Next.js", "Prisma", "PostgreSQL", "Tailwind"],
+    githubUrl: "https://github.com/seyiadeniyi/stackr",
+    liveUrl: "#",
+    stars: 175,
+    color: "#3a1a2a",
+  },
+];
+
+export const experience = [
+  {
+    role: "Senior Full Stack Developer",
+    company: "Techbridge Solutions",
+    period: "Jan 2023 — Present",
+    type: "Full-time",
+    description: "Lead developer for 3 major client products. Architected microservices migration, reduced API latency by 40%, and mentored 2 junior developers.",
+  },
+  {
+    role: "Full Stack Developer",
+    company: "NovaDev Agency",
+    period: "Jun 2021 — Dec 2022",
+    type: "Full-time",
+    description: "Built and shipped 8 client web applications. Owned frontend architecture, implemented CI/CD pipelines, and established coding standards for the team.",
+  },
+  {
+    role: "Frontend Developer Intern",
+    company: "CreativeStack NG",
+    period: "Jan 2021 — May 2021",
+    type: "Internship",
+    description: "Developed UI components in React, translated Figma designs to code, and contributed to 3 live projects during the internship period.",
+  },
+];
+
+export const education = [
+  {
+    degree: "B.Sc. Computer Science",
+    institution: "University of Lagos",
+    period: "2017 — 2021",
+    grade: "Second Class Upper (2:1)",
+  },
+  {
+    degree: "Meta Front-End Developer Certificate",
+    institution: "Coursera / Meta",
+    period: "2022",
+    grade: "Distinction",
+  },
+];
+
+export const techStack = [
+  "Next.js", "React.js", "TypeScript", "JavaScript", "Node.js",
+  "Express.js", "PostgreSQL", "MySQL", "MongoDB", "Prisma",
+  "Tailwind CSS", "REST APIs", "GraphQL", "Git", "Docker",
+  "Vercel", "Railway", "AWS S3", "Redis", "Jest",
+];
